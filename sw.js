@@ -1,4 +1,4 @@
-const CACHE_NAME = 'efkfft-lernapp-v1';
+const CACHE_NAME = 'efkfft-lernapp-v2';
 const APP_ASSETS = [
   './',
   './index.html',
